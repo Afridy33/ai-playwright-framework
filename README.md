@@ -28,4 +28,4 @@ Python · pytest · Playwright · GitHub Actions
 ## Author
 
 Syed Afridy Hussain · QA / SDET · Dublin
-[LinkedIn](https://w
+[LinkedIn](https://www.linkedin.com/in/afridy)
