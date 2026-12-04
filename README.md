@@ -10,7 +10,7 @@ AI in testing is everywhere, but most claims are never measured. This project ad
 
 ## Plan
 
-- [*] **Phase 1:** Page objects + UI tests on [Sauce Demo](https://www.saucedemo.com)
+- [x] **Phase 1:** Page objects + UI tests on [Sauce Demo](https://www.saucedemo.com)
 - [ ] **Phase 2:** API tests on [Restful-booker](https://restful-booker.herokuapp.com/apidoc/index.html) + CI with GitHub Actions
 - [ ] **Phase 3:** AI failure triage: product bug, broken locator, timing, environment or test data
 - [ ] **Phase 4:** Scorecard: 20 deliberate failures, how often the AI gets it right
